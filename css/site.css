@@ -241,7 +241,7 @@ h1 em { font-weight: 600; color: inherit; }
 }
 .cell, .steps li, .job, .person, .families article {
   --wash: url("../images/services-floor.jpg");
-  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.84)), var(--wash);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.58)), var(--wash);
   background-size: cover;
   background-position: center;
 }
