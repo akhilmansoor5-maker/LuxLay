@@ -77,3 +77,52 @@
     if (fallback) fallback.hidden = Boolean(pop);
   });
 })();
+
+(function () {
+  var header = document.querySelector(".site-header");
+  if (header) {
+    var solid = function () {
+      header.classList.toggle("is-solid", window.scrollY > 24);
+    };
+    window.addEventListener("scroll", solid, { passive: true });
+    solid();
+  }
+
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still || !("IntersectionObserver" in window)) return;
+
+  var onView = function (nodes, run, options) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        run(entry.target);
+      });
+    }, options);
+    nodes.forEach(function (node) { observer.observe(node); });
+  };
+
+  var blocks = document.querySelectorAll(
+    ".section-title, .team-head, .partner, .tile, .cell, .steps li, .brand, .job, .product, .feature-panel, .figure"
+  );
+  blocks.forEach(function (node) { node.classList.add("reveal"); });
+  onView(blocks, function (node) {
+    var index = Array.prototype.indexOf.call(node.parentNode.children, node);
+    node.style.transitionDelay = (index % 4) * 80 + "ms";
+    node.classList.add("is-in");
+    // Drop the stagger afterwards so hover states answer immediately.
+    setTimeout(function () { node.style.transitionDelay = ""; }, 1200);
+  }, { rootMargin: "0px 0px -8% 0px" });
+
+  onView(document.querySelectorAll("[data-count-to]"), function (node) {
+    var end = Number(node.getAttribute("data-count-to"));
+    var began = null;
+    var step = function (now) {
+      if (began === null) began = now;
+      var t = Math.min((now - began) / 1400, 1);
+      node.textContent = Math.round(end * (1 - Math.pow(1 - t, 3))).toLocaleString("en-US");
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }, { threshold: 0.6 });
+})();

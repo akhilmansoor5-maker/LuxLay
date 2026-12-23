@@ -17,7 +17,7 @@ const points = [
     body: "We visit the site so the laying team can settle questions before they become stains, hollow spots or a failed bond.",
   },
   {
-    title: "Ready in three godowns",
+    title: "Ready in three warehouses",
     body: "Stock in Manjeri, Kottakkal and Calicut, delivered when the slab is ready to go down.",
   },
 ];

@@ -8,8 +8,8 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=8">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css?v=9">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -21,6 +21,7 @@
     "slogan": "Where fine surfaces begin."
   }
   </script>
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -52,7 +53,7 @@
       <div class="hero-shade"></div>
       <div class="wrap hero-copy">
         <p class="kicker">Manjeri · Kottakkal · Calicut</p>
-        <h1>Where fine surfaces <em>begin.</em></h1>
+        <h1 class="display"><span class="line"><span>Where fine</span></span> <span class="line"><span>surfaces <em>begin.</em></span></span></h1>
         <p class="lede">Tile adhesives, waterproofing and construction chemicals for people who build in Kerala. We look at the job before we name a bag, then stay with it on site.</p>
         <div class="actions">
           <a class="btn btn-sand" href="contact.html">Talk about a project</a>
@@ -62,12 +63,18 @@
     </section>
     <div class="stat-panel wrap">
       <div class="statbar">
-        <div><strong>Nearly 5</strong><span>years supplying sites</span></div>
-        <div><strong>3</strong><span>godowns, ready stock</span></div>
-        <div><strong>700+</strong><span>customers across Kerala</span></div>
-        <div><strong>50,000+</strong><span>sq ft on the largest jobs</span></div>
+        <div><strong>Nearly <span data-count-to="5">5</span></strong><span>years supplying sites</span></div>
+        <div><strong data-count-to="3">3</strong><span>warehouses, ready stock</span></div>
+        <div><strong><span data-count-to="700">700</span>+</strong><span>customers across Kerala</span></div>
+        <div><strong><span data-count-to="50000">50,000</span>+</strong><span>sq ft on the largest jobs</span></div>
       </div>
-      <p class="materials">Ceramic · Vitrified · Italian marble · Large-format slabs · Waterproofing · Epoxy grout · Pools · Facades</p>
+    </div>
+
+    <div class="marquee" aria-label="Materials we work with">
+      <div class="marquee-track">
+        <ul><li>Ceramic</li><li>Vitrified</li><li>Italian marble</li><li>Large-format slabs</li><li>Waterproofing</li><li>Epoxy grout</li><li>Pools</li><li>Facades</li></ul>
+        <ul aria-hidden="true"><li>Ceramic</li><li>Vitrified</li><li>Italian marble</li><li>Large-format slabs</li><li>Waterproofing</li><li>Epoxy grout</li><li>Pools</li><li>Facades</li></ul>
+      </div>
     </div>
 
     <section class="sheet">
@@ -76,26 +83,38 @@
           <h2>Four ways onto a site.</h2>
           <a class="more" href="services.html">The full service list</a>
         </div>
-        <div class="cells">
-          <a class="cell" href="services.html#adhesives">
-            <span class="ico ico-trowel" aria-hidden="true"></span>
-            <h2>Tile adhesives</h2>
-            <p>Kerakoll, Emwite and Livora. Large slabs start at C2 with S1.</p>
+        <div class="tiles">
+          <a class="tile" href="services.html#adhesives">
+            <img src="images/card-adhesive.jpg" alt="" width="1600" height="900" loading="lazy">
+            <span class="tile-num">01</span>
+            <span class="tile-body">
+              <h3>Tile adhesives</h3>
+              <span>Kerakoll, Emwite and Livora. Large slabs start at C2 with S1.</span>
+            </span>
           </a>
-          <a class="cell" href="services.html#waterproofing">
-            <span class="ico ico-drop" aria-hidden="true"></span>
-            <h2>Waterproofing</h2>
-            <p>Terraces, bathrooms, sunken slabs, tanks and basements.</p>
+          <a class="tile" href="services.html#waterproofing">
+            <img src="images/card-waterproof.jpg" alt="" width="1600" height="900" loading="lazy">
+            <span class="tile-num">02</span>
+            <span class="tile-body">
+              <h3>Waterproofing</h3>
+              <span>Terraces, bathrooms, sunken slabs, tanks and basements.</span>
+            </span>
           </a>
-          <a class="cell" href="services.html#chemicals">
-            <span class="ico ico-sack" aria-hidden="true"></span>
-            <h2>Construction chemicals</h2>
-            <p>The rest of the site, from the same supplier as the adhesive.</p>
+          <a class="tile" href="services.html#chemicals">
+            <img src="images/card-chemicals.jpg" alt="" width="1600" height="900" loading="lazy">
+            <span class="tile-num">03</span>
+            <span class="tile-body">
+              <h3>Construction chemicals</h3>
+              <span>The rest of the site, from the same supplier as the adhesive.</span>
+            </span>
           </a>
-          <a class="cell" href="services.html#application">
-            <span class="ico ico-pin" aria-hidden="true"></span>
-            <h2>Application</h2>
-            <p>Product choice, a site inspection, and applicators we work with.</p>
+          <a class="tile" href="services.html#application">
+            <img src="images/card-apply.jpg" alt="" width="1600" height="900" loading="lazy">
+            <span class="tile-num">04</span>
+            <span class="tile-body">
+              <h3>Application</h3>
+              <span>Product choice, a site inspection, and applicators we work with.</span>
+            </span>
           </a>
         </div>
       </div>
@@ -126,6 +145,18 @@
             <h2>Ready stock</h2>
             <p>Held in Manjeri, Kottakkal and Calicut, then taken to the site.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature">
+      <img src="images/marble-floor.jpg" alt="" width="1600" height="900" loading="lazy">
+      <div class="wrap">
+        <div class="feature-panel">
+          <p class="kicker">Our specialism</p>
+          <h2>Italian and imported marble.</h2>
+          <p>Premium stone leaves little room for error. We match the adhesive to the stone, the slab size and the area, then guide the laying team on site.</p>
+          <a class="more" href="services.html#marble">How we lay marble</a>
         </div>
       </div>
     </section>
@@ -190,7 +221,7 @@
     <div class="wrap foot">
       <div>
         <img src="images/brand/luxlay-ink.png" alt="LUXLAY" width="126" height="24">
-        <p>Tile adhesives, waterproofing and construction chemicals. Godowns in Manjeri, Kottakkal and Calicut. Delivery across Kerala.</p>
+        <p>Tile adhesives, waterproofing and construction chemicals. Warehouses in Manjeri, Kottakkal and Calicut. Delivery across Kerala.</p>
       </div>
       <nav aria-label="Footer">
         <a href="about.html">About</a>
@@ -217,6 +248,6 @@
     <p class="legal wrap">© 2026 LUXLAY. Where fine surfaces begin. <a href="https://akhilmansoor.com/" target="_blank" rel="noopener noreferrer">Made by Akhil Mansoor</a></p>
   </footer>
   <a class="btn btn-sand float-wa" href="https://wa.me/918921581057?text=Hello%20LUXLAY%2C%20I%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-  <script src="js/site.js"></script>
+  <script src="js/site.js?v=9"></script>
 </body>
 </html>

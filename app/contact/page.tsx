@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { Container, PageHero } from "@/components/ui";
-import { contacts, districts, godowns, site, whatsappHref } from "@/lib/content";
+import { contacts, districts, warehouses, site, whatsappHref } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Call or WhatsApp LUXLAY in Kerala. Dhanish and Shameem. Godowns in Manjeri, Kottakkal and Calicut.",
+  description: "Call or WhatsApp LUXLAY in Kerala. Dhanish and Shameem. Warehouses in Manjeri, Kottakkal and Calicut.",
 };
 
 export default function ContactPage() {
@@ -45,7 +45,7 @@ export default function ContactPage() {
               </a>
             </div>
             <p className="mt-8 text-sm leading-relaxed text-muted">
-              Godowns in {godowns.join(", ")}. Delivering across {districts.join(", ")} and the rest of Kerala.
+              Warehouses in {warehouses.join(", ")}. Delivering across {districts.join(", ")} and the rest of Kerala.
             </p>
           </div>
           <EnquiryForm />

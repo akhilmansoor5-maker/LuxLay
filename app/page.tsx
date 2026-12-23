@@ -10,7 +10,7 @@ import {
   districts,
   epoxyFeatures,
   epoxyUses,
-  godowns,
+  warehouses,
   marquee,
   method,
   principles,
@@ -72,7 +72,7 @@ export default function HomePage() {
           <dl className="grid grid-cols-2 gap-6 border-t border-line py-8 sm:grid-cols-4">
             <div>
               <dt className="text-3xl font-semibold tracking-tight">3</dt>
-              <dd className="mt-1 text-sm text-muted">Godowns, in {godowns.join(", ")}</dd>
+              <dd className="mt-1 text-sm text-muted">Warehouses, in {warehouses.join(", ")}</dd>
             </div>
             <div>
               <dt className="text-3xl font-semibold tracking-tight">700+</dt>
@@ -279,7 +279,7 @@ export default function HomePage() {
             <article>
               <h3 className="text-xl font-semibold">Ready when you are</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">
-                Stock held in three godowns, ready when the site needs it.
+                Stock held in three warehouses, ready when the site needs it.
               </p>
             </article>
           </div>

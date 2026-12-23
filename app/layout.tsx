@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s · LUXLAY",
   },
   description:
-    "LUXLAY supplies tile adhesives, waterproofing and construction chemicals across Kerala, and guides the system before the first tile is laid. Godowns in Manjeri, Kottakkal and Calicut.",
+    "LUXLAY supplies tile adhesives, waterproofing and construction chemicals across Kerala, and guides the system before the first tile is laid. Warehouses in Manjeri, Kottakkal and Calicut.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

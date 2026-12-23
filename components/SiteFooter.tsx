@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { brandLinks, contacts, districts, godowns, site, systems, whatsappHref } from "@/lib/content";
+import { brandLinks, contacts, districts, warehouses, site, systems, whatsappHref } from "@/lib/content";
 
 export function SiteFooter() {
   return (
@@ -11,7 +11,7 @@ export function SiteFooter() {
             Tile adhesives, waterproofing and construction chemicals, with the technical guidance to use them right.
           </p>
           <p className="mt-4 text-sm text-muted">
-            Godowns in {godowns.join(", ")}. Delivering across Kerala.
+            Warehouses in {warehouses.join(", ")}. Delivering across Kerala.
           </p>
         </div>
         <div className="md:col-span-3">

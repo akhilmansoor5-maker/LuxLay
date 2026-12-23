@@ -49,7 +49,7 @@ export const brandLinks = [
   { href: "/brands/sika", label: "Sika", role: "Dealer" },
 ] as const;
 
-export const godowns = ["Manjeri", "Kottakkal", "Calicut"] as const;
+export const warehouses = ["Manjeri", "Kottakkal", "Calicut"] as const;
 
 export const districts = [
   "Malappuram",

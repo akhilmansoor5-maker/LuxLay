@@ -22,7 +22,7 @@ export default function KerakollPage() {
           <div className="mb-10 flex flex-col gap-6 border border-line p-6 sm:flex-row sm:items-center">
             <img src="/brand/kerakoll.png" alt="Kerakoll, The GreenBuilding Company" className="h-16 w-auto bg-black px-3" />
             <p className="max-w-2xl text-muted">
-              These are products we supply and can show. The Kerakoll range is wider. Most grades are in stock at our godowns, and any grade can be ordered.
+              These are products we supply and can show. The Kerakoll range is wider. Most grades are in stock at our warehouses, and any grade can be ordered.
             </p>
           </div>
           <ProductGrid products={kerakollProducts} />
