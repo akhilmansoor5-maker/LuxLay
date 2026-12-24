@@ -1,10 +1,10 @@
 # Publish only the static site.
 .next
 node_modules
-app
-components
-lib
-public
+/app
+/components
+/lib
+/public
 package.json
 package-lock.json
 tsconfig.json
@@ -13,6 +13,6 @@ next-env.d.ts
 eslint.config.mjs
 postcss.config.mjs
 AGENTS.md
-*.pdf
-*.jpeg
-*.PNG
+/*.pdf
+/*.jpeg
+/*.PNG
