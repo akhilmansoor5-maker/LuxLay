@@ -103,7 +103,7 @@
   };
 
   var blocks = document.querySelectorAll(
-    ".section-title, .team-head, .partner, .tile, .cell, .steps li, .brand, .job, .product, .feature-panel, .figure"
+    ".section-title, .team-head, .partner, .tile, .cell, .steps li, .brand, .job, .product, .feature-panel, .figure, .shot"
   );
   blocks.forEach(function (node) { node.classList.add("reveal"); });
   onView(blocks, function (node) {
