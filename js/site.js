@@ -125,4 +125,12 @@
     };
     requestAnimationFrame(step);
   }, { threshold: 0.6 });
+
+  // A filtered project row on a phone starts again from the first card.
+  document.querySelectorAll(".filters button").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var row = document.querySelector(".ledger");
+      if (row) row.scrollLeft = 0;
+    });
+  });
 })();

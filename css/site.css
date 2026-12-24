@@ -899,3 +899,98 @@ input, textarea { background: var(--bg); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* == Phones: smaller type, tighter spacing, swipeable card rows == */
+@media (max-width: 700px) {
+  :root { --header: 62px; }
+  body { font-size: 14.5px; line-height: 1.65; }
+  .logo img { height: 21px; }
+  .menu-btn { min-height: 44px; padding: 0 14px; font-size: 10.5px; }
+  h1 { font-size: 1.85rem; margin-bottom: 16px; }
+  h1.display { font-size: clamp(2.1rem, 10vw, 2.7rem); }
+  .section-title h2, .copy h2, .band h2, .sheet h2, .team h2, .feature h2 { font-size: 1.45rem; }
+  .cell h2, .brand h2, .person h2, .job h2, .families h3, .product h3, .steps strong, .tile h3, .gallery-title, .brand strong { font-size: 1.05rem; }
+  .lede { font-size: 0.95rem; line-height: 1.7; }
+  .cell p, .brand p, .person p, .job p, .steps span, .plain li, .facts li, .key { font-size: 13.5px; }
+  .pull { font-size: 1.1rem; }
+  .kicker { margin-bottom: 14px; font-size: 10.5px; gap: 10px; letter-spacing: 0.2em; }
+  .kicker::before { width: 24px; }
+  .btn { min-height: 46px; padding: 0 20px; font-size: 10.5px; }
+  .actions { gap: 10px; margin-top: 20px; }
+
+  .hero, .page-hero { min-height: 76svh; }
+  .page-hero.short { min-height: 56svh; }
+  .hero .wrap, .page-hero .wrap { padding: 72px 0 32px; }
+  .band, .sheet, .team { padding: 48px 0; }
+  .section-title { margin-bottom: 22px; gap: 12px; }
+  .team-head { margin-bottom: 28px; }
+
+  .statbar div { padding: 18px 10px; }
+  .statbar strong { font-size: 1.45rem; }
+  .statbar > div > span { font-size: 10px; margin-top: 6px; }
+  .marquee li { padding: 14px 0 14px 22px; gap: 22px; font-size: 0.9rem; }
+
+  .split, .two { gap: 28px; }
+  .split > *, .two > * { min-width: 0; }
+  .split img, .figure img { height: 220px; }
+
+  /* Swipe rows: the next card peeks in from the right */
+  .cells, .cells-3, .steps, .tiles, .brand-grid, .products, .ledger, .gallery, .families {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    margin-inline: -16px;
+    padding: 2px 16px 6px;
+    scroll-padding-inline: 16px;
+    border: 0;
+  }
+  .cells > *, .steps > *, .tiles > *, .brand-grid > *, .products > *, .ledger > *, .gallery > *, .families > * {
+    flex: 0 0 76%;
+    min-width: 0;
+    margin: 0;
+    scroll-snap-align: start;
+  }
+  .steps { margin-top: 24px; }
+  .families { margin-top: 18px; }
+  .js .cells > .reveal, .js .steps > .reveal, .js .tiles > .reveal, .js .brand-grid > .reveal, .js .products > .reveal, .js .ledger > .reveal, .js .gallery > .reveal { opacity: 1; transform: none; }
+  .cell, .steps li { border: 1px solid var(--line); background: #fff; padding: 22px 20px 24px; }
+  .job, .person, .brand { padding: 22px 20px; }
+  .job:hover, .brand:hover { translate: none; }
+  .cell h2 { margin-top: 12px; }
+  .steps li::before { font-size: 1.1rem; margin-bottom: 12px; }
+  .ico { width: 30px; height: 30px; -webkit-mask-size: 24px 24px; mask-size: 24px 24px; }
+  .tile { min-height: 340px; }
+  .tile-body { padding: 18px; }
+  .tile-body > span { font-size: 12.5px; }
+  .brand-logo { height: 84px; }
+  .brand img { max-height: 76px; }
+  .gallery > * { flex-basis: 68%; }
+  .shot.wide img { aspect-ratio: 4 / 5; flex: none; height: auto; }
+  .gallery-title { margin: 30px 0 12px; }
+
+  /* The two partners stay side by side, with equal weight */
+  .partners { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .partner h3 { margin-top: 14px; font-size: 1.1rem; }
+  .partner-role { font-size: 9.5px; letter-spacing: 0.16em; }
+  .partner-links { flex-direction: column; align-items: center; gap: 0; margin-top: 6px; }
+  .partner-links a { font-size: 12.5px; }
+
+  .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding: 2px 16px; }
+  .filters button { flex: none; min-height: 44px; font-size: 12.5px; }
+  .service-jump { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .service-jump a { min-height: 56px; padding: 8px 6px; font-size: 11.5px; }
+
+  .feature { padding: 220px 0 16px; }
+  .feature-panel { padding: 22px 18px; }
+  .site-footer { padding: 48px 0 96px; }
+  .foot { gap: 24px; }
+  .foot p, .foot a { font-size: 13px; }
+  .foot nav { flex-direction: row; flex-wrap: wrap; gap: 4px 18px; }
+  .socials { display: flex; }
+  .socials a { min-width: 72px; min-height: 62px; font-size: 11px; }
+  .socials svg { width: 22px; height: 22px; }
+  .legal { margin-top: 28px; font-size: 11.5px; }
+}
